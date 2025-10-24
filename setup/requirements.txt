@@ -1,0 +1,7 @@
+ipywidgets
+jupyterlab
+matplotlib
+pandas
+scikit-learn
+scikit-optimize
+seaborn
