@@ -1,10 +1,23 @@
-# Dockerized Jupyter
+# AI ML Ops
+
+This repo stores code for Johns Hopkins AI ML Ops Fall 2025.
+
+## Containerized Notebooks
+
+The `notebooks` folder holds `Jupyter` notebooks.  For this class, I'm using a RapidsAI base image for the container.  As of `cuML` version 25 there's a oneliner to accelerate `scikit-learn` APIs.  It's awesome.  
+
+`%load_ext cuml.accel` does it all, before any other imports.
+
+![GPU Utilization](GpuUtilization.png)
+
+
+### Dockerized Jupyter
 
 This is my take on Dockerized Jupyter.  I use it for Keras and Tensorflow projects.  It assumes notebooks are in `<current working directory>/notebooks/` and datasets are in `<current working directory>/notebooks/datasets`.
 
 Collaboration is installed by default (via `jupyter_collaboration`)!  So if you install this on a server feel free to work it with your team.  [See `jupyter_collaboration` docs](https://jupyterlab-realtime-collaboration.readthedocs.io/en/latest/).
 
-# Requirements
+### Requirements
 
 - [Install docker-ce](https://docs.docker.com/engine/install/)
 
